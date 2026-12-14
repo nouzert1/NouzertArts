@@ -1,0 +1,98 @@
+# Nouzert Arts
+
+Abra uma imagem, descreva a mudança e veja o resultado. A edição roda no seu PC, sem assinatura. Depois de instalar, você pode usar o programa offline.
+
+**[Baixar Nouzert Arts para Windows · ZIP de 48,4 MB](https://github.com/nouzert1/NouzertArts/releases/download/v1.0.2/Nouzert-Arts-v1.0.2-win-x64.zip)**
+
+Dentro do ZIP, o arquivo **LEIA-ME.txt** traz as instruções rápidas.
+
+Você precisa de Windows 64 bits e placa NVIDIA com suporte a CUDA e BF16. Reserve **60 GB livres** para instalar. A pasta pronta ocupa cerca de **49,35 GB**. Testamos em uma RTX 4060 Laptop de 8 GB.
+
+## Como instalar
+
+1. **Prepare o Python.** Se já tem o Python 3.13 de 64 bits, pule este passo. Senão, [baixe o instalador oficial](https://www.python.org/ftp/python/3.13.17/python-3.13.17-amd64.exe), abra o arquivo e clique em **Install Now**.
+2. **Extraia o ZIP.** Clique com o botão direito no arquivo baixado do Nouzert Arts, escolha **Extrair tudo** e abra a pasta extraída.
+3. **Dê dois cliques em Instalar.cmd.** Mantenha a internet ligada e a janela aberta. Os modelos são grandes e o download pode demorar. Quando aparecer **Tudo pronto!**, abra **Nouzert Arts.exe**.
+
+Da próxima vez, abra apenas **Nouzert Arts.exe**. Para acessar pela área de trabalho, crie um atalho e mantenha o programa na pasta instalada.
+
+## Sua primeira edição
+
+Clique em **Abrir imagem**, escolha uma foto e escreva o pedido. Experimente este exemplo com os controles iniciais.
+
+> Transforme esta foto em anime. Mantenha a pose, a cor do cabelo e o fundo.
+
+Clique em **Editar imagem**. O resultado aparece à direita e fica salvo na **Galeria**. Use **Salvar como** para enviar o PNG a alguém ou **Usar como base** para continuar editando.
+
+![Exemplo de edição com Photo-to-Anime. À esquerda ficam a imagem de entrada, o pedido e os controles. À direita aparece o resultado.](docs/interface.jpg)
+
+<details>
+<summary><strong>Por que um ZIP de 48,4 MB precisa de 60 GB livres?</strong></summary>
+
+O ZIP traz o aplicativo e o instalador. Na primeira execução de **Instalar.cmd**, o computador baixa os modelos usados para editar offline e as bibliotecas da placa de vídeo. Os 60 GB incluem uma margem para arquivos temporários. São valores de espaço em disco, separados da memória da placa de vídeo.
+
+| O que fica instalado | Para que serve | Espaço aproximado |
+| --- | --- | ---: |
+| Rapid AIO V4 | Gera a edição da imagem. | 20,43 GB |
+| Qwen, codificador de texto e imagem | Interpreta a imagem e o pedido. | 16,58 GB |
+| 11 adaptadores LoRA | Orientam o tipo de edição, como anime ou iluminação. | 4,19 GB |
+| VAE | Converte a imagem para o formato usado pelo modelo e reconstrói o resultado. | 254 MB |
+| Processador, vocabulário e configurações | Preparam o texto e a imagem. | 21 MB |
+| PyTorch e bibliotecas da GPU | Executam os cálculos na placa de vídeo. | 7,42 GB |
+| Outras bibliotecas do Python | Carregam os modelos e processam os arquivos. | 395 MB |
+| Aplicativo e guia | Mostram a interface e as instruções. | 49 MB |
+| **Total da pasta instalada** | **Sem contar suas imagens e o cache externo do instalador.** | **49,35 GB** |
+
+Os cinco primeiros itens somam **41,48 GB**. Os dois maiores modelos juntos ocupam **37,01 GB**. Os valores são arredondados em GB decimais. O Windows pode mostrar cerca de 46 GiB para os mesmos arquivos.
+
+</details>
+
+<details>
+<summary><strong>O que faz cada um dos 11 adaptadores e quanto ocupa?</strong></summary>
+
+Escolha um adaptador por edição. Todos já estão incluídos nos **4,19 GB** da tabela acima.
+
+| Adaptador | Experimente para | Tamanho |
+| --- | --- | ---: |
+| Photo-to-Anime | Transformar uma foto em anime | 295 MB |
+| Multiple-Angles | Mudar o ponto de vista da câmera | 236 MB |
+| Light-Restoration | Suavizar sombras e luzes marcadas | 236 MB |
+| Relight | Mudar a iluminação da cena | 236 MB |
+| Multi-Angle-Lighting | Mudar a direção da luz | 295 MB |
+| Edit-Skin | Ajustar a aparência da pele | 295 MB |
+| Next-Scene | Imaginar a cena seguinte | 295 MB |
+| Flat-Log | Reduzir o contraste das cores | 295 MB |
+| Upscale-Image | Realçar detalhes da imagem | 1.180 MB |
+| Upscale2K | Reforçar detalhes e nitidez | 590 MB |
+| Dotted-Illustration | Criar uma ilustração com pontos | 236 MB |
+
+O programa solicita 1024 pixels no lado maior, inclusive com Upscale2K. O nome do adaptador não determina a resolução final.
+
+</details>
+
+<details>
+<summary><strong>Como ajustar uma edição?</strong></summary>
+
+- Comece com **Photo-to-Anime**, **4 passos**, **guidance 1,0** e semente **Aleatória**. Mais passos e guidance acima de 1,0 podem aumentar o tempo de processamento.
+- Para comparar dois pedidos, fixe a **semente** e mantenha os demais controles iguais. A semente usada fica no arquivo JSON ao lado do PNG em `galeria`.
+- A instrução vai ao modelo sem tradução automática. A edição pode mudar a imagem inteira. Descreva também o que deseja manter.
+- O original fica intacto. A pasta `referencias` guarda cópias das imagens abertas. A pasta `logs` guarda diagnósticos.
+
+</details>
+
+<details>
+<summary><strong>O que fazer se algo der errado?</strong></summary>
+
+- **O download parou.** Confira a conexão e o espaço livre. Abra **Instalar.cmd** outra vez na mesma pasta. Ele reaproveita os arquivos válidos.
+- **Falta Python.** Instale a versão do primeiro passo com o inicializador Python habilitado. Depois, execute **Instalar.cmd** novamente.
+- **A GPU não foi reconhecida.** Confira o driver NVIDIA e o suporte a CUDA e BF16. O instalador testa a placa antes de baixar os modelos.
+- **O programa abre, mas não edita.** Confira se extraiu o ZIP inteiro e executou **Instalar.cmd**. Mantenha o EXE junto dos outros arquivos extraídos.
+- **O botão está desativado.** Abra uma imagem PNG, JPEG ou WebP e escreva o pedido. O limite é de 48 megapixels, proporção de 16 para 1 e 1.500 caracteres.
+
+</details>
+
+## Compartilhar
+
+Envie o [link desta página](https://github.com/nouzert1/NouzertArts) ou o ZIP original. O download é público e dispensa conta no GitHub. Use o botão de download acima. A opção **Code → Download ZIP** baixa apenas a documentação.
+
+[Notas da versão](https://github.com/nouzert1/NouzertArts/releases/tag/v1.0.2) · [Créditos e componentes](CREDITOS.txt)

@@ -1,0 +1,27 @@
+Nouzert Arts — Componentes de terceiros
+
+Os módulos qwenimage foram compilados a partir dos arquivos originais da revisão 26983cc62186de97abdcc7f3922997fd33af21e0.
+Copyright 2025 Qwen-Image Team and The HuggingFace Team. All rights reserved.
+Apache License 2.0. O texto da licença acompanha a distribuição em licencas/Apache-2.0.txt.
+https://github.com/PRITHIVSAKTHIUR/Qwen-Image-Edit-2509-LoRAs-Fast-Lazy-Load/tree/26983cc62186de97abdcc7f3922997fd33af21e0
+
+A interface usa Qt, PySide6 Essentials e Shiboken6 6.12.1 sob GNU LGPL v3. As licenças LGPL e GPL acompanham a distribuição. Os componentes Qt podem ser substituídos por versões compatíveis. É permitida a engenharia reversa para depurar modificações nessas bibliotecas.
+https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/
+https://download.qt.io/official_releases/qt/6.12/6.12.1/single/
+
+As licenças de Python, Pillow e PyInstaller também estão na pasta licencas.
+Os modelos são baixados separadamente de seus respectivos repositórios. Consulte os termos de cada modelo antes de redistribuir seus pesos.
+
+rapid   https://huggingface.co/prithivMLmods/Qwen-Image-Edit-Rapid-AIO-V4
+qwen   https://huggingface.co/Qwen/Qwen-Image-Edit-2509
+Photo-to-Anime   https://huggingface.co/autoweeb/Qwen-Image-Edit-2509-Photo-to-Anime
+Multiple-Angles   https://huggingface.co/dx8152/Qwen-Edit-2509-Multiple-angles
+Light-Restoration   https://huggingface.co/dx8152/Qwen-Image-Edit-2509-Light_restoration
+Relight   https://huggingface.co/dx8152/Qwen-Image-Edit-2509-Relight
+Multi-Angle-Lighting   https://huggingface.co/dx8152/Qwen-Edit-2509-Multi-Angle-Lighting
+Edit-Skin   https://huggingface.co/tlennon-ie/qwen-edit-skin
+Next-Scene   https://huggingface.co/lovis93/next-scene-qwen-image-lora-2509
+Flat-Log   https://huggingface.co/tlennon-ie/QwenEdit2509-FlatLogColor
+Upscale-Image   https://huggingface.co/vafipas663/Qwen-Edit-2509-Upscale-LoRA
+Upscale2K   https://huggingface.co/valiantcat/Qwen-Image-Edit-2509-Upscale2K
+Dotted-Illustration   https://huggingface.co/prithivMLmods/QIE-2509-Dotted-Illustration
