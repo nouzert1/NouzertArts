@@ -2,7 +2,7 @@
 
 Abra uma imagem, descreva a mudança e veja o resultado. A edição roda no seu PC, sem assinatura. Depois de instalar, você pode usar o programa offline.
 
-**[Baixar Nouzert Arts para Windows · ZIP de 48,4 MB](https://github.com/nouzert1/NouzertArts/releases/download/v1.0.2/Nouzert-Arts-v1.0.2-win-x64.zip)**
+**[Baixar Nouzert Arts para Windows · ZIP de 48,4 MB](https://github.com/nouzert1/NouzertArts/releases/download/v1.0.3/Nouzert-Arts-v1.0.3-win-x64.zip)**
 
 Dentro do ZIP, o arquivo **LEIA-ME.txt** traz as instruções rápidas.
 
@@ -15,6 +15,10 @@ Você precisa de Windows 64 bits e placa NVIDIA com suporte a CUDA e BF16. Reser
 3. **Dê dois cliques em Instalar.cmd.** Mantenha a internet ligada e a janela aberta. Os modelos são grandes e o download pode demorar. Quando aparecer **Tudo pronto!**, abra **Nouzert Arts.exe**.
 
 Da próxima vez, abra apenas **Nouzert Arts.exe**. Para acessar pela área de trabalho, crie um atalho e mantenha o programa na pasta instalada.
+
+## Como atualizar sem baixar os modelos de novo
+
+Se você já usa a versão NVIDIA 1.0.1 ou 1.0.2, feche o programa e copie apenas o **Nouzert Arts.exe** do novo ZIP para a pasta instalada, substituindo o anterior. Ao abrir o app, ele move os JSONs das edições reconhecidas para a pasta `metadados`, ao lado de `galeria`. As imagens ficam onde estão. Para fazer backup das edições com os pedidos e as sementes, guarde as duas pastas.
 
 ## Sua primeira edição
 
@@ -74,7 +78,7 @@ O programa solicita 1024 pixels no lado maior, inclusive com Upscale2K. O nome d
 <summary><strong>Como ajustar uma edição?</strong></summary>
 
 - Comece com **Photo-to-Anime**, **4 passos**, **guidance 1,0** e semente **Aleatória**. Mais passos e guidance acima de 1,0 podem aumentar o tempo de processamento.
-- Para comparar dois pedidos, fixe a **semente** e mantenha os demais controles iguais. A semente usada fica no arquivo JSON ao lado do PNG em `galeria`.
+- Para comparar dois pedidos, fixe a **semente** e mantenha os demais controles iguais. Na **Galeria**, abra a imagem e passe o mouse sobre as dimensões para consultar o pedido e a semente. O JSON correspondente fica em `metadados`.
 - A instrução vai ao modelo sem tradução automática. A edição pode mudar a imagem inteira. Descreva também o que deseja manter.
 - O original fica intacto. A pasta `referencias` guarda cópias das imagens abertas. A pasta `logs` guarda diagnósticos.
 
@@ -95,4 +99,4 @@ O programa solicita 1024 pixels no lado maior, inclusive com Upscale2K. O nome d
 
 Envie o [link desta página](https://github.com/nouzert1/NouzertArts) ou o ZIP original. O download é público e dispensa conta no GitHub. Use o botão de download acima. A opção **Code → Download ZIP** baixa apenas a documentação.
 
-[Notas da versão](https://github.com/nouzert1/NouzertArts/releases/tag/v1.0.2) · [Créditos e componentes](CREDITOS.txt)
+[Notas da versão](https://github.com/nouzert1/NouzertArts/releases/tag/v1.0.3) · [Créditos e componentes](CREDITOS.txt)
