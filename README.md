@@ -2,11 +2,11 @@
 
 Edite uma imagem ou crie uma prancha de personagem com diferentes ângulos, expressões e cenários. A edição roda no seu PC, sem assinatura. Depois de instalar, você pode usar o programa offline.
 
-**[Baixar Nouzert Arts para Windows · ZIP de 48,4 MB](https://github.com/nouzert1/NouzertArts/releases/download/v1.1.0/Nouzert-Arts-v1.1.0-win-x64.zip)**
+**[Baixar Nouzert Arts para Windows · ZIP de 78,3 MB](https://github.com/nouzert1/NouzertArts/releases/download/v1.1.1/Nouzert-Arts-v1.1.1-win-x64.zip)**
 
 Dentro do ZIP, o arquivo **LEIA-ME.txt** traz as instruções rápidas.
 
-Você precisa de Windows 64 bits e placa NVIDIA com suporte a CUDA e BF16. Reserve **60 GB livres** para instalar. A pasta pronta ocupa cerca de **49,35 GB**. Testamos em uma RTX 4060 Laptop de 8 GB.
+Você precisa de Windows 64 bits e placa NVIDIA com suporte a CUDA e BF16. Reserve **60 GB livres** para instalar. A pasta pronta ocupa cerca de **49,38 GB**. Testamos em uma RTX 4060 Laptop de 8 GB.
 
 ## Como instalar
 
@@ -18,9 +18,17 @@ Da próxima vez, abra apenas **Nouzert Arts.exe**. Para acessar pela área de tr
 
 ## Como atualizar sem baixar os modelos de novo
 
-Se você já usa a versão NVIDIA 1.0.1 a 1.0.4, feche o programa e substitua apenas o **Nouzert Arts.exe** pelo do novo ZIP. Os modelos instalados continuam valendo.
+Se você já usa a versão NVIDIA 1.0.1 a 1.1.0, feche o programa e substitua apenas o **Nouzert Arts.exe** pelo do novo ZIP. Os modelos instalados continuam valendo.
 
 A partir da versão 1.0.4, cada edição salva apenas o PNG na pasta `galeria`. Os JSONs de edições anteriores continuam legíveis em `metadados`. Se você não precisa mais dos pedidos e sementes antigos, pode excluir esses JSONs sem afetar as imagens. Mantenha os arquivos de configuração da pasta principal.
+
+## Remover o fundo de uma ilustração
+
+Na tela principal, abra uma imagem ou selecione um resultado da **Galeria** e clique em **Remover fundo**. Não é preciso escrever um pedido. A galeria recebe uma cópia com o sufixo `_sem_fundo.png`, nas dimensões da imagem, com transparência. O original permanece intacto. O xadrez aparece só na prévia.
+
+Para um lote, marque **Remover fundo** na **Criação avançada** antes de gerar. Cada variação é salva já recortada. **Exportar prancha** reúne os recortes em um PNG transparente sem legendas. Para guardar também a cena completa, gere com a opção desmarcada e recorte depois na tela principal.
+
+No primeiro uso, o aplicativo pede autorização para baixar o [modelo de recorte de personagens do SkyTNT](https://huggingface.co/skytnt/anime-seg) (176 MB). O recorte roda na CPU e funciona offline após o download. O modelo é voltado a ilustrações e anime. Confira fios de cabelo, espaços entre dedos e acessórios finos antes de usar o PNG.
 
 ## Criação avançada
 
@@ -36,7 +44,7 @@ Abra **Criação avançada** no topo da janela. Para testar, comece com uma imag
 
 O programa usa uma semente por lote. Se você marcar **Frente**, o resultado frontal vira a base das outras imagens. Se começar sem referência, a primeira imagem passa a orientar as seguintes. Nos demais casos, cada variação usa a referência original. O modelo pode mudar detalhes do rosto, da roupa e do fundo.
 
-A geração é sequencial. Após a primeira imagem, o aplicativo estima o tempo restante. **Interromper** preserva os PNGs prontos. Para **Continuar** na mesma sessão, mantenha os ajustes, os arquivos e a seleção de pendências. A ficha e a fila ficam na memória enquanto o aplicativo está aberto. **Limpar ficha** e **Novo** descartam essa seleção e mantêm os arquivos da galeria.
+Use o botão **Minimizar** da janela avançada para deixar a geração em andamento e volte pela barra de tarefas do Windows. A geração é sequencial. Após a primeira imagem, o aplicativo estima o tempo restante. **Interromper** preserva os PNGs prontos. Para **Continuar** na mesma sessão, mantenha os ajustes, os arquivos e a seleção de pendências. A ficha e a fila ficam na memória enquanto o aplicativo está aberto. **Limpar ficha** e **Novo** descartam essa seleção e mantêm os arquivos da galeria.
 
 ## Sua primeira edição
 
@@ -49,7 +57,7 @@ Clique em **Editar imagem**. O resultado aparece à direita e fica salvo na **Ga
 ![Exemplo de edição com Photo-to-Anime. À esquerda ficam a imagem de entrada, o pedido e os controles. À direita aparece o resultado.](docs/interface.jpg)
 
 <details>
-<summary><strong>Por que um ZIP de 48,4 MB precisa de 60 GB livres?</strong></summary>
+<summary><strong>Por que um ZIP de 78,3 MB precisa de 60 GB livres?</strong></summary>
 
 O ZIP traz o aplicativo e o instalador. Na primeira execução de **Instalar.cmd**, o computador baixa os modelos usados para editar offline e as bibliotecas da placa de vídeo. Os 60 GB incluem uma margem para arquivos temporários. São valores de espaço em disco, separados da memória da placa de vídeo.
 
@@ -62,8 +70,8 @@ O ZIP traz o aplicativo e o instalador. Na primeira execução de **Instalar.cmd
 | Processador, vocabulário e configurações | Preparam o texto e a imagem. | 21 MB |
 | PyTorch e bibliotecas da GPU | Executam os cálculos na placa de vídeo. | 7,42 GB |
 | Outras bibliotecas do Python | Carregam os modelos e processam os arquivos. | 395 MB |
-| Aplicativo e guia | Mostram a interface e as instruções. | 49 MB |
-| **Total da pasta instalada** | **Sem contar suas imagens e o cache externo do instalador.** | **49,35 GB** |
+| Aplicativo e guia | Mostram a interface e as instruções. | 79 MB |
+| **Total da pasta instalada** | **Sem o recorte opcional, suas imagens e o cache externo do instalador.** | **49,38 GB** |
 
 Os cinco primeiros itens somam **41,48 GB**. Os dois maiores modelos juntos ocupam **37,01 GB**. Os valores são arredondados em GB decimais. O Windows pode mostrar cerca de 46 GiB para os mesmos arquivos.
 
@@ -117,4 +125,4 @@ O programa solicita 1024 pixels no lado maior, inclusive com Upscale2K. O nome d
 
 Envie o [link desta página](https://github.com/nouzert1/NouzertArts) ou o ZIP original. O download é público e dispensa conta no GitHub. Use o botão de download acima. A opção **Code → Download ZIP** baixa apenas a documentação.
 
-[Notas da versão](https://github.com/nouzert1/NouzertArts/releases/tag/v1.1.0) · [Créditos e componentes](CREDITOS.txt)
+[Notas da versão](https://github.com/nouzert1/NouzertArts/releases/tag/v1.1.1) · [Créditos e componentes](CREDITOS.txt)

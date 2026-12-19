@@ -25,3 +25,11 @@ Flat-Log   https://huggingface.co/tlennon-ie/QwenEdit2509-FlatLogColor
 Upscale-Image   https://huggingface.co/vafipas663/Qwen-Edit-2509-Upscale-LoRA
 Upscale2K   https://huggingface.co/valiantcat/Qwen-Image-Edit-2509-Upscale2K
 Dotted-Illustration   https://huggingface.co/prithivMLmods/QIE-2509-Dotted-Illustration
+
+Recorte opcional de personagens
+IS-Net de SkyTNT (Apache 2.0), baixado separadamente
+https://huggingface.co/skytnt/anime-seg/tree/493cb60893f47441b26ec4fb9a306bce9e342982
+https://github.com/SkyTNT/anime-segmentation
+O executável inclui ONNX Runtime para CPU e NumPy, com as respectivas licenças e avisos de terceiros.
+https://github.com/microsoft/onnxruntime
+https://github.com/numpy/numpy
