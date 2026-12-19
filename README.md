@@ -1,8 +1,8 @@
 # Nouzert Arts
 
-Abra uma imagem, descreva a mudança e veja o resultado. A edição roda no seu PC, sem assinatura. Depois de instalar, você pode usar o programa offline.
+Edite uma imagem ou crie uma prancha de personagem com diferentes ângulos, expressões e cenários. A edição roda no seu PC, sem assinatura. Depois de instalar, você pode usar o programa offline.
 
-**[Baixar Nouzert Arts para Windows · ZIP de 48,4 MB](https://github.com/nouzert1/NouzertArts/releases/download/v1.0.4/Nouzert-Arts-v1.0.4-win-x64.zip)**
+**[Baixar Nouzert Arts para Windows · ZIP de 48,4 MB](https://github.com/nouzert1/NouzertArts/releases/download/v1.1.0/Nouzert-Arts-v1.1.0-win-x64.zip)**
 
 Dentro do ZIP, o arquivo **LEIA-ME.txt** traz as instruções rápidas.
 
@@ -18,9 +18,25 @@ Da próxima vez, abra apenas **Nouzert Arts.exe**. Para acessar pela área de tr
 
 ## Como atualizar sem baixar os modelos de novo
 
-Se você já usa a versão NVIDIA 1.0.1, 1.0.2 ou 1.0.3, feche o programa e substitua apenas o **Nouzert Arts.exe** pelo do novo ZIP. Os modelos instalados continuam valendo.
+Se você já usa a versão NVIDIA 1.0.1 a 1.0.4, feche o programa e substitua apenas o **Nouzert Arts.exe** pelo do novo ZIP. Os modelos instalados continuam valendo.
 
 A partir da versão 1.0.4, cada edição salva apenas o PNG na pasta `galeria`. Os JSONs de edições anteriores continuam legíveis em `metadados`. Se você não precisa mais dos pedidos e sementes antigos, pode excluir esses JSONs sem afetar as imagens. Mantenha os arquivos de configuração da pasta principal.
+
+## Criação avançada
+
+Abra **Criação avançada** no topo da janela. Para testar, comece com uma imagem e uma única variação. A edição simples continua disponível na tela principal.
+
+1. Use **Arquivo** ou **Galeria** para escolher uma referência. Se preferir começar só com texto, o modo experimental usa uma tela branca vertical de 768 × 1024.
+2. Em **Identidade**, escolha o **Tipo de personagem**. Animal, monstro, robô e outras categorias têm listas de espécies próprias. Por exemplo, escolha **Animal** e **Lobo** para pedir um lobo com postura natural. **Animal humanoide** permite pedir o mesmo animal com postura ereta.
+3. Ajuste o **Visual** e a **Cena**. Em **Guia de tags**, pesquise em português ou inglês e clique em **Aplicar à ficha**. Um campo definido como **Livre** não acrescenta instruções. **Conferir pedidos** mostra o texto que o motor vai receber.
+4. Use **Só cena** para uma imagem. Os atalhos **Vistas**, **Expressões** e **Ambientes** escolhem grupos. Em **Personalizar…** você pode combinar até 16 variações. Para um retrato triste, use **Só cena** e escolha **Retrato** e **Triste** na aba **Cena**.
+5. Clique em **Gerar**. A referência fica visível até chegar o primeiro PNG. As imagens aparecem na prancha conforme terminam. Clique em uma delas para ampliar. **Ver resultados** permite abrir uma imagem no editor e **Exportar prancha** reúne o lote em outro PNG.
+
+![Criação avançada com duas imagens do mesmo personagem, de frente e de perfil.](docs/criacao.png)
+
+O programa usa uma semente por lote. Se você marcar **Frente**, o resultado frontal vira a base das outras imagens. Se começar sem referência, a primeira imagem passa a orientar as seguintes. Nos demais casos, cada variação usa a referência original. O modelo pode mudar detalhes do rosto, da roupa e do fundo.
+
+A geração é sequencial. Após a primeira imagem, o aplicativo estima o tempo restante. **Interromper** preserva os PNGs prontos. Para **Continuar** na mesma sessão, mantenha os ajustes, os arquivos e a seleção de pendências. A ficha e a fila ficam na memória enquanto o aplicativo está aberto. **Limpar ficha** e **Novo** descartam essa seleção e mantêm os arquivos da galeria.
 
 ## Sua primeira edição
 
@@ -101,4 +117,4 @@ O programa solicita 1024 pixels no lado maior, inclusive com Upscale2K. O nome d
 
 Envie o [link desta página](https://github.com/nouzert1/NouzertArts) ou o ZIP original. O download é público e dispensa conta no GitHub. Use o botão de download acima. A opção **Code → Download ZIP** baixa apenas a documentação.
 
-[Notas da versão](https://github.com/nouzert1/NouzertArts/releases/tag/v1.0.4) · [Créditos e componentes](CREDITOS.txt)
+[Notas da versão](https://github.com/nouzert1/NouzertArts/releases/tag/v1.1.0) · [Créditos e componentes](CREDITOS.txt)
