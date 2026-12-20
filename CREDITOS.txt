@@ -37,3 +37,11 @@ https://github.com/numpy/numpy
 Segmentação opcional para o efeito Slime
 AnimeSeg v3, conversão ONNX distribuída por VioletXF e baixada separadamente.
 https://huggingface.co/VioletXF/manga-character-parts-coreml/tree/455a6c49d8da28ccdaaa503b292550dea64af747
+
+Referências da ficha
+Atlas de poses e roupas, edição de GeekLord. Poses originais de Gia (@giaaibusi).
+https://github.com/GeekLord/ai-pose-gallery-zh
+Trajes históricos Shisei de wquguru. Referências ilustrativas.
+CharaDB de たき AI. Tags CC0. Imagens para consulta, sem redistribuição e sem uso para retratar pessoas reais ou menores.
+https://github.com/taki-ttt/charadb/blob/main/LICENSE
+As miniaturas são baixadas diretamente das fontes durante a instalação.

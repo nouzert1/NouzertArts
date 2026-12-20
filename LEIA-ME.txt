@@ -1,0 +1,20 @@
+NOUZERT ARTS 1.3.0   |   WINDOWS X64
+
+1. Instale Python 3.13 x64, se necessário. Use Windows installer (64-bit).
+   https://www.python.org/downloads/release/python-31317/
+2. Se usou o ZIP, extraia tudo antes de abrir Instalar.cmd.
+   Se abriu o instalador EXE, aguarde a janela de instalação terminar.
+3. Quando aparecer Tudo pronto!, abra Nouzert Arts.exe.
+
+Use uma GPU NVIDIA com CUDA e BF16. Reserve 60 GB livres e mantenha
+a internet ligada na primeira instalação. O app completo ocupa cerca
+de 49,40 GB sem os opcionais. Os modelos válidos são reaproveitados.
+
+Para atualizar, feche o aplicativo e use a mesma edição na pasta atual.
+Mantenha a galeria, os modelos e as referências. O EXE avulso repõe
+a interface e exige uma instalação completa da mesma versão.
+
+Abra sua imagem, clique em Ficha de personagem, escolha uma vista em
+Poses e um traje em Roupas. Confira o pedido antes de gerar.
+Se faltarem cartões, execute Reparar-ficha.cmd e reabra o aplicativo.
+O arquivo logs/instalacao.log registra erros. Leia README.md e CREDITOS.txt.
