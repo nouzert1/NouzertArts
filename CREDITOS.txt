@@ -33,3 +33,7 @@ https://github.com/SkyTNT/anime-segmentation
 O executável inclui ONNX Runtime para CPU e NumPy, com as respectivas licenças e avisos de terceiros.
 https://github.com/microsoft/onnxruntime
 https://github.com/numpy/numpy
+
+Segmentação opcional para o efeito Slime
+AnimeSeg v3, conversão ONNX distribuída por VioletXF e baixada separadamente.
+https://huggingface.co/VioletXF/manga-character-parts-coreml/tree/455a6c49d8da28ccdaaa503b292550dea64af747

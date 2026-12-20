@@ -2,7 +2,7 @@
 
 Edite uma imagem ou crie uma prancha de personagem com diferentes ângulos, expressões e cenários. A edição roda no seu PC, sem assinatura. Depois de instalar, você pode usar o programa offline.
 
-**[Baixar Nouzert Arts para Windows · ZIP de 78,3 MB](https://github.com/nouzert1/NouzertArts/releases/download/v1.1.1/Nouzert-Arts-v1.1.1-win-x64.zip)**
+**[Baixar Nouzert Arts para Windows · ZIP de 78,3 MB](https://github.com/nouzert1/NouzertArts/releases/download/v1.2.0/Nouzert-Arts-v1.2.0-win-x64.zip)**
 
 Dentro do ZIP, o arquivo **LEIA-ME.txt** traz as instruções rápidas.
 
@@ -18,7 +18,7 @@ Da próxima vez, abra apenas **Nouzert Arts.exe**. Para acessar pela área de tr
 
 ## Como atualizar sem baixar os modelos de novo
 
-Se você já usa a versão NVIDIA 1.0.1 a 1.1.0, feche o programa e substitua apenas o **Nouzert Arts.exe** pelo do novo ZIP. Os modelos instalados continuam valendo.
+Se você já usa a versão NVIDIA 1.0.1 a 1.1.1, feche o programa e substitua apenas o **Nouzert Arts.exe** pelo do novo ZIP. Os modelos instalados continuam valendo.
 
 A partir da versão 1.0.4, cada edição salva apenas o PNG na pasta `galeria`. Os JSONs de edições anteriores continuam legíveis em `metadados`. Se você não precisa mais dos pedidos e sementes antigos, pode excluir esses JSONs sem afetar as imagens. Mantenha os arquivos de configuração da pasta principal.
 
@@ -26,25 +26,47 @@ A partir da versão 1.0.4, cada edição salva apenas o PNG na pasta `galeria`. 
 
 Na tela principal, abra uma imagem ou selecione um resultado da **Galeria** e clique em **Remover fundo**. Não é preciso escrever um pedido. A galeria recebe uma cópia com o sufixo `_sem_fundo.png`, nas dimensões da imagem, com transparência. O original permanece intacto. O xadrez aparece só na prévia.
 
-Para um lote, marque **Remover fundo** na **Criação avançada** antes de gerar. Cada variação é salva já recortada. **Exportar prancha** reúne os recortes em um PNG transparente sem legendas. Para guardar também a cena completa, gere com a opção desmarcada e recorte depois na tela principal.
+Marque **Remover fundo** na **Criação avançada** antes de gerar. Cada variação é salva já recortada. **Exportar prancha** reúne os recortes em um PNG transparente sem legendas quando todos os resultados têm fundo removido. Para guardar também a cena completa, gere com a opção desmarcada e recorte depois na tela principal.
 
 No primeiro uso, o aplicativo pede autorização para baixar o [modelo de recorte de personagens do SkyTNT](https://huggingface.co/skytnt/anime-seg) (176 MB). O recorte roda na CPU e funciona offline após o download. O modelo é voltado a ilustrações e anime. Confira fios de cabelo, espaços entre dedos e acessórios finos antes de usar o PNG.
+
+## Transformar a personagem sem perder os traços
+
+Na tela principal, abra uma ilustração, escreva `slime gosma rosa` e clique em **Aplicar Slime**. Na **Criação avançada**, escolha **Identidade → Monstro → Slime (gosma)** e mantenha **Preservar identidade da referência** marcado.
+
+- Para manter o desenho, escolha **Minha cena** e deixe os outros atributos em **Livre**. Use **Cor da espécie** para a cor do gel ou escreva `slime rosa`, `slime verde` ou `slime lilás` na descrição. A cor junto de Slime tem prioridade sobre **Cor da espécie** e, por último, **Pele**. Os lábios e o cabelo acompanham o tom escolhido. **Visual → Cor do cabelo** permite dar outra cor às mechas. Sem escolher cor, a pele fica azul-clara e o cabelo verde-menta com reflexos brancos e pontas em degradê verde-limão.
+- **Aplicar Slime** identifica pele, lábios e cabelo, cria reflexos e arredonda pontas livres. Salva uma cópia em PNG com as dimensões e a transparência da referência. **Remover fundo** também funciona aqui.
+- Para mudar a cena, adicione uma descrição, pose, expressão ou outra variação. O botão passa a indicar a geração. A IA redesenha a cena antes do efeito e pode mudar detalhes. Confira o pedido na prévia. Com preservação ativa, cada vista usa a referência original.
+- Para outras espécies, experimente `dragão vermelho`, `raposa branca` ou `elfa lilás` no início do pedido. O modelo recebe uma descrição dos traços da espécie e instruções para manter a identidade. **Cor da espécie** se aplica aos novos traços ou ao **Revestimento** escolhido. Por exemplo, escolha escamas vermelhas, cabelo verde e olhos azuis em campos separados. Confira o pedido antes de gerar. O modelo pode variar as cores e os detalhes.
+- Desmarque **Preservar identidade da referência** para liberar a anatomia da criatura. Sem imagem de referência a criação continua livre.
+
+O efeito local usa a CPU. No primeiro uso, o aplicativo pede autorização para baixar o [modelo de segmentação](https://huggingface.co/VioletXF/manga-character-parts-coreml/blob/455a6c49d8da28ccdaaa503b292550dea64af747/body-skin.json) de 468 MB. Ele funciona offline depois disso. Para melhores resultados, use uma ilustração de uma única personagem bem visível. A separação pode falhar em dedos, detalhes do rosto e acessórios com cores próximas às da pele.
 
 ## Criação avançada
 
 Abra **Criação avançada** no topo da janela. Para testar, comece com uma imagem e uma única variação. A edição simples continua disponível na tela principal.
 
+Em **Identidade → Espécies e raças…**, use **Abrir todas** ou **Fechar todas** para navegar pelas 17 pastas. A busca aceita nomes em português e inglês, com ou sem acento. Selecione uma opção dentro da pasta e clique em **Aplicar à ficha**. Os campos **Tipo de personagem** e **Espécie** mudam juntos. A escolha de uma espécie não inicia uma geração.
+
+Para uma harpia, procure **Harpy** e escolha **Harpia**. As asas substituem os braços. Para uma personagem com corpo de aranha, procure **Arachne** e escolha **Aracne**. O pedido inclui um único corpo de aranha com quatro patas de cada lado. Confira o resultado, pois o modelo pode variar o número de membros.
+
 1. Use **Arquivo** ou **Galeria** para escolher uma referência. Se preferir começar só com texto, o modo experimental usa uma tela branca vertical de 768 × 1024.
-2. Em **Identidade**, escolha o **Tipo de personagem**. Animal, monstro, robô e outras categorias têm listas de espécies próprias. Por exemplo, escolha **Animal** e **Lobo** para pedir um lobo com postura natural. **Animal humanoide** permite pedir o mesmo animal com postura ereta.
-3. Ajuste o **Visual** e a **Cena**. Em **Guia de tags**, pesquise em português ou inglês e clique em **Aplicar à ficha**. Um campo definido como **Livre** não acrescenta instruções. **Conferir pedidos** mostra o texto que o motor vai receber.
-4. Use **Só cena** para uma imagem. Os atalhos **Vistas**, **Expressões** e **Ambientes** escolhem grupos. Em **Personalizar…** você pode combinar até 16 variações. Para um retrato triste, use **Só cena** e escolha **Retrato** e **Triste** na aba **Cena**.
-5. Clique em **Gerar**. A referência fica visível até chegar o primeiro PNG. As imagens aparecem na prancha conforme terminam. Clique em uma delas para ampliar. **Ver resultados** permite abrir uma imagem no editor e **Exportar prancha** reúne o lote em outro PNG.
+2. Em **Identidade**, escolha o tipo, a espécie e a constituição. Com referência, a opção **Preservar identidade da referência** orienta o modelo a conservar o rosto humano, o desenho e os acessórios. Sem referência, **Mangá colorido** e **Mangá P&B** em **Cena → Estilo** permitem ativar **Base humana de mangá**. Desmarque essa opção para desenhar a criatura com anatomia própria.
+3. Em **Visual**, selecione o conjunto e a cor da roupa, se quiser alterá-los. A cor da espécie é independente. **Guia de tags** permite pesquisar em português ou inglês. **Conferir pedido** mostra o texto que o motor vai receber.
+4. Escolha uma **Variação** e uma **Pose**. Os perfis indicam para onde o nariz aponta na imagem. Algumas variações definem a pose, o enquadramento ou a expressão e desativam esses campos. Volte a **Minha cena** para combinar os ajustes livremente.
+5. Clique em **Gerar 1 imagem**. Cada clique produz um PNG e usa a referência selecionada. Para comparar, escolha outra vista e gere novamente. A prancha mostra o último resultado de cada variação. Repetir uma vista mantém as versões anteriores na galeria. Clique na imagem para ampliar ou em **Ver resultados** para abrir no editor. **Exportar prancha** reúne as imagens exibidas.
 
-![Criação avançada com duas imagens do mesmo personagem, de frente e de perfil.](docs/criacao.png)
+Para comparar mudanças, fixe a semente em **Ajustes**. O modelo recebe orientações de anatomia, roupa e ângulo no pedido principal, inclusive com guidance 1.0. Essas orientações reduzem conflitos entre instruções. O modelo ainda pode errar membros, o lado do perfil, o rosto e os detalhes do traje.
 
-O programa usa uma semente por lote. Se você marcar **Frente**, o resultado frontal vira a base das outras imagens. Se começar sem referência, a primeira imagem passa a orientar as seguintes. Nos demais casos, cada variação usa a referência original. O modelo pode mudar detalhes do rosto, da roupa e do fundo.
+Use **Minimizar** para deixar a geração em andamento e volte pela barra de tarefas do Windows. **Interromper** preserva as imagens prontas. **Limpar ficha** e **Novo** descartam a seleção e mantêm os arquivos da galeria.
 
-Use o botão **Minimizar** da janela avançada para deixar a geração em andamento e volte pela barra de tarefas do Windows. A geração é sequencial. Após a primeira imagem, o aplicativo estima o tempo restante. **Interromper** preserva os PNGs prontos. Para **Continuar** na mesma sessão, mantenha os ajustes, os arquivos e a seleção de pendências. A ficha e a fila ficam na memória enquanto o aplicativo está aberto. **Limpar ficha** e **Novo** descartam essa seleção e mantêm os arquivos da galeria.
+### Usar só o traço de um anime
+
+Abra uma ilustração e escolha uma **Referência de traço** na aba **Animes**. Os dez títulos são atalhos para combinações editáveis de **Linha**, **Sombras** e **Detalhes**. O título não vai para o modelo. Os atalhos usam o adaptador selecionado em **Ajustes**, sem baixar modelos novos.
+
+Com **Minha cena**, descrição vazia e os demais campos livres, o aplicativo pede que o modelo mude só o acabamento e preserve personagem, expressão, enquadramento e cenário. Use **Restaurar traço** para recuperar a combinação do título. Escolher **Livre** no seletor de referência limpa os três controles. Os ajustes de linha e sombras têm prioridade sobre escolhas incompatíveis de traço ou cel shading em **Cena → Acabamento**.
+
+Em **Cena**, você pode escolher **Mangá colorido** ou **Mangá P&B** e definir a expressão separadamente. Estatura, cabelo, roupa, pose e espécie continuam na ficha. Ao escolher **Costas**, o aplicativo conserva o cabelo e omite a franja e os detalhes do rosto no pedido. Volte a **Frente** para recuperá-los. O resultado de cada vista é uma nova interpretação da imagem.
 
 ## Sua primeira edição
 
@@ -71,7 +93,7 @@ O ZIP traz o aplicativo e o instalador. Na primeira execução de **Instalar.cmd
 | PyTorch e bibliotecas da GPU | Executam os cálculos na placa de vídeo. | 7,42 GB |
 | Outras bibliotecas do Python | Carregam os modelos e processam os arquivos. | 395 MB |
 | Aplicativo e guia | Mostram a interface e as instruções. | 79 MB |
-| **Total da pasta instalada** | **Sem o recorte opcional, suas imagens e o cache externo do instalador.** | **49,38 GB** |
+| **Total da pasta instalada** | **Sem os modelos opcionais, suas imagens e o cache externo do instalador.** | **49,38 GB** |
 
 Os cinco primeiros itens somam **41,48 GB**. Os dois maiores modelos juntos ocupam **37,01 GB**. Os valores são arredondados em GB decimais. O Windows pode mostrar cerca de 46 GiB para os mesmos arquivos.
 
@@ -125,4 +147,4 @@ O programa solicita 1024 pixels no lado maior, inclusive com Upscale2K. O nome d
 
 Envie o [link desta página](https://github.com/nouzert1/NouzertArts) ou o ZIP original. O download é público e dispensa conta no GitHub. Use o botão de download acima. A opção **Code → Download ZIP** baixa apenas a documentação.
 
-[Notas da versão](https://github.com/nouzert1/NouzertArts/releases/tag/v1.1.1) · [Créditos e componentes](CREDITOS.txt)
+[Notas da versão](https://github.com/nouzert1/NouzertArts/releases/tag/v1.2.0) · [Créditos e componentes](CREDITOS.txt)
