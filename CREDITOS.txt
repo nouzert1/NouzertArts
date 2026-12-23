@@ -45,3 +45,7 @@ Trajes históricos Shisei de wquguru. Referências ilustrativas.
 CharaDB de たき AI. Tags CC0. Imagens para consulta, sem redistribuição e sem uso para retratar pessoas reais ou menores.
 https://github.com/taki-ttt/charadb/blob/main/LICENSE
 As miniaturas são baixadas diretamente das fontes durante a instalação.
+
+Esqueletos de pose (próxima versão)
+Mapas de articulações gerados a partir das poses do Atlas com o MediaPipe Pose (Apache-2.0), revisados à mão.
+https://github.com/google-ai-edge/mediapipe

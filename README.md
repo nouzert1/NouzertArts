@@ -15,6 +15,14 @@ Use o instalador para começar ou atualizar. O executável avulso só repõe a i
 - A variação **Deitada** usa o enquadramento lateral de 1024 × 576. O app sinaliza combinações incompatíveis de pose e câmera antes de gerar e identifica o resultado anterior enquanto a nova imagem é preparada.
 - **Animar GIF** oferece prévia, duração, movimentos e exportação. O recorte em PNG e o efeito Slime continuam opcionais.
 
+## Em desenvolvimento (próxima versão)
+
+Estas mudanças ainda não estão no instalador 1.3.0. Elas entram no próximo lançamento.
+
+- **Criador de personagem em camadas** como tela inicial. Para cada parte (corpo, rosto e olhos, cabelo, acessórios), escolha **Manter**, **Mudar** ou **Livre**, com as tags na ordem usada pela NovelAI. O resultado vai direto para a Ficha.
+- **Poses por esqueleto.** A Ficha passa a guiar a pose com um mapa de pontos das articulações em vez do desenho do manequim. As linhas do manequim deixam de aparecer na imagem e a cabeça não é mais colada sobre o corpo. A imagem de referência serve para recriar a personagem na cena nova, não para ser copiada.
+- **Pintar área no editor.** Pinte só o que deve mudar (uma peça de roupa, uma mão, um objeto) e escreva o pedido. O resto da imagem fica exatamente igual ao original. Há pincel com tamanho ajustável, borracha, desfazer e limpar.
+
 ## Instalação em três passos
 
 É necessário Windows x64, Python 3.13 x64, GPU NVIDIA com CUDA e BF16 e internet na instalação. Reserve **60 GB livres**. A instalação base ocupa aproximadamente **49,40 GB** em disco. A edição foi testada em uma RTX 4060 Laptop de 8 GB.
